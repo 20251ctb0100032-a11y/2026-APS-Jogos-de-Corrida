@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="xJDx452PIC681ptnutXo">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" plantUmlData="{&#xa;  &quot;data&quot;: &quot;@startuml\ntitle Diagrama de Objetos - Catálogo de Jogos de Corrida\n\nskinparam object {\n  BackgroundColor White\n  BorderColor Black\n  ArrowColor Black\n}\n\nobject \&quot;adminCarlos : Administrador\&quot; as adminCarlos {\n  nome = \&quot;Carlos\&quot;\n  email = \&quot;carlos@catalogo.com\&quot;\n  nivelAcesso = \&quot;Total\&quot;\n}\n\nobject \&quot;visLucas : Visitante\&quot; as visLucas {\n  nome = \&quot;Lucas\&quot;\n  email = \&quot;lucas@email.com\&quot;\n}\n\nobject \&quot;snes : Console\&quot; as snes {\n  id = 1\n  nome = \&quot;Super Nintendo\&quot;\n  fabricante = \&quot;Nintendo\&quot;\n  epoca = \&quot;Anos 90\&quot;\n}\n\nobject \&quot;topGear : Jogo\&quot; as topGear {\n  id = 10\n  titulo = \&quot;Top Gear\&quot;\n  desenvolvedora = \&quot;Gremlin Graphics\&quot;\n  anoLancamento = 1992\n  descricao = \&quot;Corrida arcade em rodovias internacionais.\&quot;\n}\n\nobject \&quot;marioKart : Jogo\&quot; as marioKart {\n  id = 11\n  titulo = \&quot;Super Mario Kart\&quot;\n  desenvolvedora = \&quot;Nintendo\&quot;\n  anoLancamento = 1992\n  descricao = \&quot;Corrida de karts com itens e pistas temáticas.\&quot;\n}\n\n&#39; Ligações (instâncias da associação \&quot;pertence a\&quot;)\ntopGear -- snes : pertence a\nmarioKart -- snes : pertence a\n\n@enduml&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="-gxKKoi09PQ7fkZAKbob-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="adminCarlos : Administrador" plantUmlId="obj_0" plantUmlBaseStyle="swimlane;collapsible=0;startSize=20.49;rounded=0;whiteSpace=wrap;fontStyle=0;fontSize=14;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;" plantUmlBaseValue="adminCarlos : Administrador" id="-gxKKoi09PQ7fkZAKbob-2">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-1" style="swimlane;collapsible=0;startSize=20.49;rounded=0;whiteSpace=wrap;fontStyle=0;fontSize=14;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;" vertex="1">
+            <mxGeometry height="77.96" width="222.6903" x="30" y="84.44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="nome = &quot;Carlos&quot;&#xa;email = &quot;carlos@catalogo.com&quot;&#xa;nivelAcesso = &quot;Total&quot;" plantUmlId="oattr_1" plantUmlBaseStyle="text;align=left;verticalAlign=top;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;fontSize=14;fillColor=none;strokeColor=none;" plantUmlBaseValue="nome = &quot;Carlos&quot;&#xa;email = &quot;carlos@catalogo.com&quot;&#xa;nivelAcesso = &quot;Total&quot;" id="-gxKKoi09PQ7fkZAKbob-3">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-2" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;fontSize=14;fillColor=none;strokeColor=none;" vertex="1">
+            <mxGeometry height="57.47" width="222.6903" y="20.49" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="visLucas : Visitante" plantUmlId="obj_2" plantUmlBaseStyle="swimlane;collapsible=0;startSize=20.49;rounded=0;whiteSpace=wrap;fontStyle=0;fontSize=14;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;" plantUmlBaseValue="visLucas : Visitante" id="-gxKKoi09PQ7fkZAKbob-4">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-1" style="swimlane;collapsible=0;startSize=20.49;rounded=0;whiteSpace=wrap;fontStyle=0;fontSize=14;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;" vertex="1">
+            <mxGeometry height="61.47" width="195.9004" x="287.6903" y="92.685" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="nome = &quot;Lucas&quot;&#xa;email = &quot;lucas@email.com&quot;" plantUmlId="oattr_3" plantUmlBaseStyle="text;align=left;verticalAlign=top;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;fontSize=14;fillColor=none;strokeColor=none;" plantUmlBaseValue="nome = &quot;Lucas&quot;&#xa;email = &quot;lucas@email.com&quot;" id="-gxKKoi09PQ7fkZAKbob-5">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-4" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;fontSize=14;fillColor=none;strokeColor=none;" vertex="1">
+            <mxGeometry height="40.980000000000004" width="195.9004" y="20.49" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="snes : Console" plantUmlId="obj_4" plantUmlBaseStyle="swimlane;collapsible=0;startSize=20.49;rounded=0;whiteSpace=wrap;fontStyle=0;fontSize=14;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;" plantUmlBaseValue="snes : Console" id="-gxKKoi09PQ7fkZAKbob-6">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-1" style="swimlane;collapsible=0;startSize=20.49;rounded=0;whiteSpace=wrap;fontStyle=0;fontSize=14;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;" vertex="1">
+            <mxGeometry height="94.44999999999999" width="185.81740000000002" x="606.9159999999999" y="256.89" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="id = 1&#xa;nome = &quot;Super Nintendo&quot;&#xa;fabricante = &quot;Nintendo&quot;&#xa;epoca = &quot;Anos 90&quot;" plantUmlId="oattr_5" plantUmlBaseStyle="text;align=left;verticalAlign=top;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;fontSize=14;fillColor=none;strokeColor=none;" plantUmlBaseValue="id = 1&#xa;nome = &quot;Super Nintendo&quot;&#xa;fabricante = &quot;Nintendo&quot;&#xa;epoca = &quot;Anos 90&quot;" id="-gxKKoi09PQ7fkZAKbob-7">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-6" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;fontSize=14;fillColor=none;strokeColor=none;" vertex="1">
+            <mxGeometry height="73.96" width="185.81740000000002" y="20.49" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="topGear : Jogo" plantUmlId="obj_6" plantUmlBaseStyle="swimlane;collapsible=0;startSize=20.49;rounded=0;whiteSpace=wrap;fontStyle=0;fontSize=14;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;" plantUmlBaseValue="topGear : Jogo" id="-gxKKoi09PQ7fkZAKbob-8">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-1" style="swimlane;collapsible=0;startSize=20.49;rounded=0;whiteSpace=wrap;fontStyle=0;fontSize=14;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;" vertex="1">
+            <mxGeometry height="110.93999999999998" width="398.20959999999997" x="518.5907" y="67.95" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="id = 10&#xa;titulo = &quot;Top Gear&quot;&#xa;desenvolvedora = &quot;Gremlin Graphics&quot;&#xa;anoLancamento = 1992&#xa;descricao = &quot;Corrida arcade em rodovias internacionais.&quot;" plantUmlId="oattr_7" plantUmlBaseStyle="text;align=left;verticalAlign=top;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;fontSize=14;fillColor=none;strokeColor=none;" plantUmlBaseValue="id = 10&#xa;titulo = &quot;Top Gear&quot;&#xa;desenvolvedora = &quot;Gremlin Graphics&quot;&#xa;anoLancamento = 1992&#xa;descricao = &quot;Corrida arcade em rodovias internacionais.&quot;" id="-gxKKoi09PQ7fkZAKbob-9">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-8" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;fontSize=14;fillColor=none;strokeColor=none;" vertex="1">
+            <mxGeometry height="90.44999999999999" width="398.20959999999997" y="20.49" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="marioKart : Jogo" plantUmlId="obj_8" plantUmlBaseStyle="swimlane;collapsible=0;startSize=20.49;rounded=0;whiteSpace=wrap;fontStyle=0;fontSize=14;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;" plantUmlBaseValue="marioKart : Jogo" id="-gxKKoi09PQ7fkZAKbob-10">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-1" style="swimlane;collapsible=0;startSize=20.49;rounded=0;whiteSpace=wrap;fontStyle=0;fontSize=14;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;" vertex="1">
+            <mxGeometry height="110.93999999999998" width="417.8491000000002" x="951.8002999999999" y="67.95" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="id = 11&#xa;titulo = &quot;Super Mario Kart&quot;&#xa;desenvolvedora = &quot;Nintendo&quot;&#xa;anoLancamento = 1992&#xa;descricao = &quot;Corrida de karts com itens e pistas temáticas.&quot;" plantUmlId="oattr_9" plantUmlBaseStyle="text;align=left;verticalAlign=top;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;fontSize=14;fillColor=none;strokeColor=none;" plantUmlBaseValue="id = 11&#xa;titulo = &quot;Super Mario Kart&quot;&#xa;desenvolvedora = &quot;Nintendo&quot;&#xa;anoLancamento = 1992&#xa;descricao = &quot;Corrida de karts com itens e pistas temáticas.&quot;" id="-gxKKoi09PQ7fkZAKbob-11">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-10" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;fontSize=14;fillColor=none;strokeColor=none;" vertex="1">
+            <mxGeometry height="90.44999999999999" width="417.8491000000002" y="20.49" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="pertence a" plantUmlId="l_10" plantUmlBaseStyle="endArrow=none;strokeColor=#000000;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="pertence a" id="-gxKKoi09PQ7fkZAKbob-12">
+          <mxCell edge="1" parent="-gxKKoi09PQ7fkZAKbob-1" source="-gxKKoi09PQ7fkZAKbob-8" style="endArrow=none;strokeColor=#000000;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="-gxKKoi09PQ7fkZAKbob-6">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="pertence a" plantUmlId="l_11" plantUmlBaseStyle="endArrow=none;strokeColor=#000000;fontColor=#000000;fontSize=13;html=1;rounded=0;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="pertence a" id="-gxKKoi09PQ7fkZAKbob-13">
+          <mxCell edge="1" parent="-gxKKoi09PQ7fkZAKbob-1" source="-gxKKoi09PQ7fkZAKbob-10" style="endArrow=none;strokeColor=#000000;fontColor=#000000;fontSize=13;html=1;rounded=0;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="-gxKKoi09PQ7fkZAKbob-6">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Diagrama de Objetos - Catálogo de Jogos de Corrida" plantUmlId="title_0" plantUmlBaseStyle="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;fontColor=#000000;align=center;verticalAlign=middle;" plantUmlBaseValue="Diagrama de Objetos - Catálogo de Jogos de Corrida" id="-gxKKoi09PQ7fkZAKbob-14">
+          <mxCell parent="-gxKKoi09PQ7fkZAKbob-1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="24" width="393" x="503.3247" y="30.000000000000004" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
