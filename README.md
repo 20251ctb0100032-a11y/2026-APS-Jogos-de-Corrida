@@ -65,3 +65,5 @@ As telas do protótipo vão para `prototipos/`.
 ---
 
 **Luiz Carlos** | Luiz Carlos Oliveira Neto
+
+# Utilizei IA para ajudar a remodelagem do projeto e auxilio de informações 
